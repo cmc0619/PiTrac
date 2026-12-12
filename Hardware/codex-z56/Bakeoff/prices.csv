@@ -1,0 +1,266 @@
+Board,MPN,References,Per set,Buy qty,Tier qty,Unit USD,Extended USD,Source or assumption,Link
+ORIG,2N3904TFR,Q4,1,5,1,0.29,1.45,DigiKey US,https://www.digikey.com/en/products/detail/onsemi/2N3904TFR/458818
+ORIG,5011,TP2,1,5,1,0.28,1.4,DigiKey US,https://www.digikey.com/en/products/detail/keystone-electronics/5011/255333
+ORIG,A750BK107M1AAAE024,C1,1,5,1,0.46,2.3,DigiKey US,https://www.digikey.com/en/products/detail/kemet/A750BK107M1AAAE024/13420054
+ORIG,A750MW337M1HAAE020,C6,1,5,1,1.62,8.1,DigiKey US,https://www.digikey.com/en/products/detail/kemet/A750MW337M1HAAE020/13420041
+ORIG,IRLU024NPBF,Q1 Q2,2,10,10,1.163,11.63,DigiKey US,https://www.digikey.com/en/products/detail/infineon-technologies/IRLU024NPBF/812400
+ORIG,K104K10X7RF5UH5,C10 C12 C14 C15 C3 C8,6,30,10,0.165,4.95,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K104K10X7RF5UH5/2356754
+ORIG,K104K20X7RH5UH5,C7,1,5,1,0.54,2.7,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K104K20X7RH5UH5/2356756
+ORIG,K105K20X7RF5TH5,C11 C2,2,10,10,0.707,7.07,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K105K20X7RF5TH5/2820552
+ORIG,K471J15C0GF5UH5,C4,1,5,1,0.36,1.8,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K471J15C0GF5UH5/15219909
+ORIG,KNP100JR-73-0R1,R10,1,5,1,0.29,1.45,DigiKey US,https://www.digikey.com/en/products/detail/yageo/KNP100JR-73-0R1/9119173
+ORIG,KNP1WSJT-52-180R,R2,1,5,1,0.22,1.1,DigiKey US,https://www.digikey.com/en/products/detail/yageo/KNP1WSJT-52-180R/9119594
+ORIG,LM317LBZRAG,U2,1,5,1,0.37,1.85,DigiKey US,https://www.digikey.com/en/products/detail/onsemi/LM317LBZRAG/1476805
+ORIG,LTL-307E,D5,1,5,1,0.19,0.95,DigiKey US,https://www.digikey.com/en/products/detail/liteon/LTL-307E/669997
+ORIG,LTL-307G,D2,1,5,1,0.25,1.25,DigiKey US,https://www.digikey.com/en/products/detail/liteon/LTL-307G/669998
+ORIG,MC33063AP,U1,1,5,1,6.03,30.15,"Mouser 595-MC33063AP, check availability",https://www.mouser.com/en/c/semiconductors/?q=MC33063
+ORIG,MCP1407-E/P,U3,1,5,1,1.25,6.25,DigiKey US,https://www.digikey.com/en/products/detail/microchip-technology/MCP1407-E-P/1228640
+ORIG,MCP3202-CI/P,U6,1,5,1,1.66,8.3,DigiKey US,https://www.digikey.com/en/products/detail/microchip-technology/MCP3202-CI-P/305924
+ORIG,MCP4801-E/P,U5,1,5,1,1.61,8.05,DigiKey US,https://www.digikey.com/en/products/detail/microchip-technology/MCP4801-E-P/MCP4801-E-P-ND/2332804
+ORIG,MFR-25FBF52-6K04,R12,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-6K04/13177
+ORIG,MFR-25FRF52-10K,R15 R18,2,10,10,0.042,0.42,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-10K/14626
+ORIG,MFR-25FRF52-1K,R17 R22 R6 R8,4,20,10,0.044,0.88,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-1K/18091930
+ORIG,MFR-25FRF52-2K,R13 R21,2,10,10,0.042,0.42,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-2K/14920
+ORIG,MFR-25FRF52-2K2,R4,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-2K2/9138953
+ORIG,MFR-25FRF52-3K,R14,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-3K/9139012
+ORIG,MFR-25FRF52-604R,R11,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-604R/14870
+ORIG,MFR-25FRF52-60K4,R3,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-60K4/15056
+ORIG,MFR-25FRF52-75K,R7,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-75K/15065
+ORIG,MFR-25FTE52-120R,R9,1,5,1,0.11,0.55,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FTE52-120R/9139747
+ORIG,MFR-25FTE52-2K49,R5,1,5,1,0.11,0.55,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FTE52-2K49/9140029
+ORIG,PH1-08-UA,J3,1,5,1,0.13,0.65,DigiKey US,https://www.digikey.com/en/products/detail/adam-tech/PH1-08-UA/9830442
+ORIG,PNP300JR-73-0R15,R1,1,5,1,0.5,2.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/PNP300JR-73-0R15/2059171
+ORIG,RCER71H475K3K1H03B,C9,1,5,1,1.1,5.5,DigiKey US,https://www.digikey.com/en/products/detail/murata-electronics/RCER71H475K3K1H03B/4277828
+ORIG,RDER72A105K2M1H03A,C5,1,5,1,0.89,4.45,DigiKey US,https://www.digikey.com/en/products/detail/murata-electronics/RDER72A105K2M1H03A/4771353
+ORIG,RLB0914-330KL,L1,1,5,1,0.78,3.9,DigiKey US,https://www.digikey.com/en/products/detail/bourns-inc/RLB0914-330KL/2561360
+ORIG,SB150-E3/73,D1,1,5,1,0.62,3.1,"Price proxy only, SB150-E3/54",https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/SB150-E3-73/2142188
+ORIG,SD103A-TR,D4,1,5,1,0.54,2.7,DigiKey US,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/SD103A-TR/3104157
+ORIG,TN2106N3-G,Q3,1,5,1,0.68,3.4,DigiKey US,https://www.digikey.com/en/products/detail/microchip-technology/TN2106N3-G/4902377
+ORIG,USB1125-GF-B,J6,1,5,1,0.88,4.4,DigiKey US,https://www.digikey.com/en/products/detail/gct/USB1125-GF-B/12819955
+ORIG,USB4085-GF-A,J2 J5,2,10,10,0.772,7.72,DigiKey US,https://www.digikey.com/en/products/detail/gct/USB4085-GF-A/2073-USB4085-GF-ACT-ND/9859733
+ORIG,VSMA1085400,D10 D11 D12 D13 D14 D15 D6 D7 D8 D9,10,50,10,2.34,117.0,DigiKey US,https://www.digikey.com/en/products/detail/vishay-semiconductor-opto-division/VSMA1085400/15786357
+ORIG,YK3210203000G,J1 J4,2,10,10,0.533,5.33,DigiKey US,https://www.digikey.com/en/products/detail/amphenol-anytek/YK3210203000G/4961227
+ORIG,ZOR-25-R-52-0R,R16 R19 R23,3,15,10,0.074,1.11,DigiKey US,https://www.digikey.com/en/products/detail/yageo/ZOR-25-R-52-0R/18795
+CLAUDE,2N3904TFR,Q4,1,5,1,0.29,1.45,DigiKey US,https://www.digikey.com/en/products/detail/onsemi/2N3904TFR/458818
+CLAUDE,5011,TP2,1,5,1,0.28,1.4,DigiKey US,https://www.digikey.com/en/products/detail/keystone-electronics/5011/255333
+CLAUDE,A750BK107M1AAAE024,C1,1,5,1,0.46,2.3,DigiKey US,https://www.digikey.com/en/products/detail/kemet/A750BK107M1AAAE024/13420054
+CLAUDE,A750MW337M1HAAE020,C6,1,5,1,1.62,8.1,DigiKey US,https://www.digikey.com/en/products/detail/kemet/A750MW337M1HAAE020/13420041
+CLAUDE,IRLU024NPBF,Q1 Q2,2,10,10,1.163,11.63,DigiKey US,https://www.digikey.com/en/products/detail/infineon-technologies/IRLU024NPBF/812400
+CLAUDE,K104K10X7RF5UH5,C10 C12 C14 C15 C3 C8,6,30,10,0.165,4.95,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K104K10X7RF5UH5/2356754
+CLAUDE,K104K20X7RH5UH5,C7,1,5,1,0.54,2.7,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K104K20X7RH5UH5/2356756
+CLAUDE,K105K20X7RF5TH5,C11 C2,2,10,10,0.707,7.07,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K105K20X7RF5TH5/2820552
+CLAUDE,K224K20X7RF5UH5,C16,1,5,1,0.62,3.1,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K224K20X7RF5UH5/2356767
+CLAUDE,K471J15C0GF5UH5,C4,1,5,1,0.36,1.8,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K471J15C0GF5UH5/15219909
+CLAUDE,KNP100JR-73-0R1,R10,1,5,1,0.29,1.45,DigiKey US,https://www.digikey.com/en/products/detail/yageo/KNP100JR-73-0R1/9119173
+CLAUDE,KNP1WSJT-52-180R,R2,1,5,1,0.22,1.1,DigiKey US,https://www.digikey.com/en/products/detail/yageo/KNP1WSJT-52-180R/9119594
+CLAUDE,LM317LBZRAG,U2,1,5,1,0.37,1.85,DigiKey US,https://www.digikey.com/en/products/detail/onsemi/LM317LBZRAG/1476805
+CLAUDE,LTL-307E,D5,1,5,1,0.19,0.95,DigiKey US,https://www.digikey.com/en/products/detail/liteon/LTL-307E/669997
+CLAUDE,LTL-307G,D2,1,5,1,0.25,1.25,DigiKey US,https://www.digikey.com/en/products/detail/liteon/LTL-307G/669998
+CLAUDE,MC33063AP,U1,1,5,1,6.03,30.15,"Mouser 595-MC33063AP, check availability",https://www.mouser.com/en/c/semiconductors/?q=MC33063
+CLAUDE,MCP1407-E/P,U3,1,5,1,1.25,6.25,DigiKey US,https://www.digikey.com/en/products/detail/microchip-technology/MCP1407-E-P/1228640
+CLAUDE,MCP3202-CI/P,U6,1,5,1,1.66,8.3,DigiKey US,https://www.digikey.com/en/products/detail/microchip-technology/MCP3202-CI-P/305924
+CLAUDE,MCP4801-E/P,U5,1,5,1,1.61,8.05,DigiKey US,https://www.digikey.com/en/products/detail/microchip-technology/MCP4801-E-P/MCP4801-E-P-ND/2332804
+CLAUDE,MF-MSMF050-2,F1,1,5,5,0.314,1.57,DigiKey US,https://www.digikey.com/en/products/detail/bourns-inc/MF-MSMF050-2/662816
+CLAUDE,MFR-25FBF52-6K04,R12,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-6K04/13177
+CLAUDE,MFR-25FRF52-10K,R15 R18 R28 R5,4,20,10,0.042,0.84,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-10K/14626
+CLAUDE,MFR-25FRF52-1K,R17 R22 R6 R8,4,20,10,0.044,0.88,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-1K/18091930
+CLAUDE,MFR-25FRF52-2K,R13 R21,2,10,10,0.042,0.42,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-2K/14920
+CLAUDE,MFR-25FRF52-2K2,R4,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-2K2/9138953
+CLAUDE,MFR-25FRF52-3K,R14,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-3K/9139012
+CLAUDE,MFR-25FRF52-604R,R11,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-604R/14870
+CLAUDE,MFR-25FRF52-60K4,R3,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-60K4/15056
+CLAUDE,MFR-25FRF52-75K,R7,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-75K/15065
+CLAUDE,MFR-25FTE52-120R,R9,1,5,1,0.11,0.55,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FTE52-120R/9139747
+CLAUDE,P4SMA39CA,D16,1,5,1,0.75,3.75,DigiKey US,https://www.digikey.com/en/products/detail/littelfuse-inc/P4SMA39CA/715367
+CLAUDE,PH1-08-UA,J3,1,5,1,0.13,0.65,DigiKey US,https://www.digikey.com/en/products/detail/adam-tech/PH1-08-UA/9830442
+CLAUDE,PNP300JR-73-0R15,R1,1,5,1,0.5,2.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/PNP300JR-73-0R15/2059171
+CLAUDE,RC1206FR-0710KL,R24 R25 R26 R27,4,20,10,0.05,1.0,DigiKey US,https://www.digikey.com/en/products/detail/yageo/RC1206FR-0710KL/731430
+CLAUDE,RCER71H475K3K1H03B,C9,1,5,1,1.1,5.5,DigiKey US,https://www.digikey.com/en/products/detail/murata-electronics/RCER71H475K3K1H03B/4277828
+CLAUDE,RDER72A105K2M1H03A,C5,1,5,1,0.89,4.45,DigiKey US,https://www.digikey.com/en/products/detail/murata-electronics/RDER72A105K2M1H03A/4771353
+CLAUDE,RLB0914-330KL,L1,1,5,1,0.78,3.9,DigiKey US,https://www.digikey.com/en/products/detail/bourns-inc/RLB0914-330KL/2561360
+CLAUDE,SB150-E3/73,D1,1,5,1,0.62,3.1,"Price proxy only, SB150-E3/54",https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/SB150-E3-73/2142188
+CLAUDE,SD103A-TR,D4,1,5,1,0.54,2.7,DigiKey US,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/SD103A-TR/3104157
+CLAUDE,TN2106N3-G,Q3,1,5,1,0.68,3.4,DigiKey US,https://www.digikey.com/en/products/detail/microchip-technology/TN2106N3-G/4902377
+CLAUDE,USB1125-GF-B,J6,1,5,1,0.88,4.4,DigiKey US,https://www.digikey.com/en/products/detail/gct/USB1125-GF-B/12819955
+CLAUDE,USB4085-GF-A,J2 J5,2,10,10,0.772,7.72,DigiKey US,https://www.digikey.com/en/products/detail/gct/USB4085-GF-A/2073-USB4085-GF-ACT-ND/9859733
+CLAUDE,VSMA1085400,D10 D11 D12 D13 D14 D15 D6 D7 D8 D9,10,50,10,2.34,117.0,DigiKey US,https://www.digikey.com/en/products/detail/vishay-semiconductor-opto-division/VSMA1085400/15786357
+CLAUDE,YK3210203000G,J1 J4,2,10,10,0.533,5.33,DigiKey US,https://www.digikey.com/en/products/detail/amphenol-anytek/YK3210203000G/4961227
+CLAUDE,ZOR-25-R-52-0R,R16 R19 R23,3,15,10,0.074,1.11,DigiKey US,https://www.digikey.com/en/products/detail/yageo/ZOR-25-R-52-0R/18795
+CODEX,2N3904TFR,Q4,1,5,1,0.29,1.45,DigiKey US,https://www.digikey.com/en/products/detail/onsemi/2N3904TFR/458818
+CODEX,5011,TP2,1,5,1,0.28,1.4,DigiKey US,https://www.digikey.com/en/products/detail/keystone-electronics/5011/255333
+CODEX,A750BK107M1AAAE024,C1,1,5,1,0.46,2.3,DigiKey US,https://www.digikey.com/en/products/detail/kemet/A750BK107M1AAAE024/13420054
+CODEX,A750MW337M1HAAE020,C6,1,5,1,1.62,8.1,DigiKey US,https://www.digikey.com/en/products/detail/kemet/A750MW337M1HAAE020/13420041
+CODEX,IRLU024NPBF,Q1 Q2,2,10,10,1.163,11.63,DigiKey US,https://www.digikey.com/en/products/detail/infineon-technologies/IRLU024NPBF/812400
+CODEX,K104K10X7RF5UH5,C10 C12 C14 C15 C3 C8,6,30,10,0.165,4.95,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K104K10X7RF5UH5/2356754
+CODEX,K104K20X7RH5UH5,C7,1,5,1,0.54,2.7,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K104K20X7RH5UH5/2356756
+CODEX,K105K20X7RF5TH5,C11 C2,2,10,10,0.707,7.07,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K105K20X7RF5TH5/2820552
+CODEX,K471J15C0GF5UH5,C4,1,5,1,0.36,1.8,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K471J15C0GF5UH5/15219909
+CODEX,KNP100JR-73-0R1,R10,1,5,1,0.29,1.45,DigiKey US,https://www.digikey.com/en/products/detail/yageo/KNP100JR-73-0R1/9119173
+CODEX,KNP1WSJT-52-180R,R2,1,5,1,0.22,1.1,DigiKey US,https://www.digikey.com/en/products/detail/yageo/KNP1WSJT-52-180R/9119594
+CODEX,LM317LBZRAG,U2,1,5,1,0.37,1.85,DigiKey US,https://www.digikey.com/en/products/detail/onsemi/LM317LBZRAG/1476805
+CODEX,LTL-307E,D5,1,5,1,0.19,0.95,DigiKey US,https://www.digikey.com/en/products/detail/liteon/LTL-307E/669997
+CODEX,LTL-307G,D2,1,5,1,0.25,1.25,DigiKey US,https://www.digikey.com/en/products/detail/liteon/LTL-307G/669998
+CODEX,MC33063AP,U1,1,5,1,6.03,30.15,"Mouser 595-MC33063AP, check availability",https://www.mouser.com/en/c/semiconductors/?q=MC33063
+CODEX,MCP1407-E/P,U3,1,5,1,1.25,6.25,DigiKey US,https://www.digikey.com/en/products/detail/microchip-technology/MCP1407-E-P/1228640
+CODEX,MCP3202-CI/P,U6,1,5,1,1.66,8.3,DigiKey US,https://www.digikey.com/en/products/detail/microchip-technology/MCP3202-CI-P/305924
+CODEX,MCP4801-E/P,U5,1,5,1,1.61,8.05,DigiKey US,https://www.digikey.com/en/products/detail/microchip-technology/MCP4801-E-P/MCP4801-E-P-ND/2332804
+CODEX,MFR-25FBF52-6K04,R12,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-6K04/13177
+CODEX,MFR-25FRF52-10K,R15 R18,2,10,10,0.042,0.42,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-10K/14626
+CODEX,MFR-25FRF52-1K,R17 R22 R6 R8,4,20,10,0.044,0.88,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-1K/18091930
+CODEX,MFR-25FRF52-2K,R13 R21,2,10,10,0.042,0.42,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-2K/14920
+CODEX,MFR-25FRF52-2K2,R4,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-2K2/9138953
+CODEX,MFR-25FRF52-3K,R14,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-3K/9139012
+CODEX,MFR-25FRF52-604R,R11,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-604R/14870
+CODEX,MFR-25FRF52-60K4,R3,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-60K4/15056
+CODEX,MFR-25FRF52-75K,R7,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-75K/15065
+CODEX,MFR-25FTE52-120R,R9,1,5,1,0.11,0.55,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FTE52-120R/9139747
+CODEX,MFR-25FTE52-6K8,R5,1,5,1,0.11,0.55,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FTE52-6K8/9140367
+CODEX,PH1-08-UA,J3,1,5,1,0.13,0.65,DigiKey US,https://www.digikey.com/en/products/detail/adam-tech/PH1-08-UA/9830442
+CODEX,PNP300JR-73-0R15,R1,1,5,1,0.5,2.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/PNP300JR-73-0R15/2059171
+CODEX,RCER71H475K3K1H03B,C9,1,5,1,1.1,5.5,DigiKey US,https://www.digikey.com/en/products/detail/murata-electronics/RCER71H475K3K1H03B/4277828
+CODEX,RDER72A105K2M1H03A,C5,1,5,1,0.89,4.45,DigiKey US,https://www.digikey.com/en/products/detail/murata-electronics/RDER72A105K2M1H03A/4771353
+CODEX,RLB0914-330KL,L1,1,5,1,0.78,3.9,DigiKey US,https://www.digikey.com/en/products/detail/bourns-inc/RLB0914-330KL/2561360
+CODEX,SB150-E3/73,D1,1,5,1,0.62,3.1,"Price proxy only, SB150-E3/54",https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/SB150-E3-73/2142188
+CODEX,SD103A-TR,D4,1,5,1,0.54,2.7,DigiKey US,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/SD103A-TR/3104157
+CODEX,TN2106N3-G,Q3,1,5,1,0.68,3.4,DigiKey US,https://www.digikey.com/en/products/detail/microchip-technology/TN2106N3-G/4902377
+CODEX,USB1125-GF-B,J6,1,5,1,0.88,4.4,DigiKey US,https://www.digikey.com/en/products/detail/gct/USB1125-GF-B/12819955
+CODEX,USB4085-GF-A,J2 J5,2,10,10,0.772,7.72,DigiKey US,https://www.digikey.com/en/products/detail/gct/USB4085-GF-A/2073-USB4085-GF-ACT-ND/9859733
+CODEX,VSMA1085400,D10 D11 D12 D13 D14 D15 D6 D7 D8 D9,10,50,10,2.34,117.0,DigiKey US,https://www.digikey.com/en/products/detail/vishay-semiconductor-opto-division/VSMA1085400/15786357
+CODEX,YK3210203000G,J1 J4,2,10,10,0.533,5.33,DigiKey US,https://www.digikey.com/en/products/detail/amphenol-anytek/YK3210203000G/4961227
+CODEX,ZOR-25-R-52-0R,R16 R19 R23,3,15,10,0.074,1.11,DigiKey US,https://www.digikey.com/en/products/detail/yageo/ZOR-25-R-52-0R/18795
+FABLE,2N3904TFR,Q4,1,5,1,0.29,1.45,DigiKey US,https://www.digikey.com/en/products/detail/onsemi/2N3904TFR/458818
+FABLE,5011,TP2,1,5,1,0.28,1.4,DigiKey US,https://www.digikey.com/en/products/detail/keystone-electronics/5011/255333
+FABLE,A750BK107M1AAAE024,C1,1,5,1,0.46,2.3,DigiKey US,https://www.digikey.com/en/products/detail/kemet/A750BK107M1AAAE024/13420054
+FABLE,A750MW337M1HAAE020,C6,1,5,1,1.62,8.1,DigiKey US,https://www.digikey.com/en/products/detail/kemet/A750MW337M1HAAE020/13420041
+FABLE,IRLU024NPBF,Q1 Q2,2,10,10,1.163,11.63,DigiKey US,https://www.digikey.com/en/products/detail/infineon-technologies/IRLU024NPBF/812400
+FABLE,K104K10X7RF5UH5,C10 C12 C14 C15 C3 C8,6,30,10,0.165,4.95,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K104K10X7RF5UH5/2356754
+FABLE,K104K20X7RH5UH5,C7,1,5,1,0.54,2.7,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K104K20X7RH5UH5/2356756
+FABLE,K105K20X7RF5TH5,C11 C2,2,10,10,0.707,7.07,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K105K20X7RF5TH5/2820552
+FABLE,K224K20X7RF5UH5,C16,1,5,1,0.62,3.1,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K224K20X7RF5UH5/2356767
+FABLE,K471J15C0GF5UH5,C4,1,5,1,0.36,1.8,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K471J15C0GF5UH5/15219909
+FABLE,KNP100JR-73-0R1,R10,1,5,1,0.29,1.45,DigiKey US,https://www.digikey.com/en/products/detail/yageo/KNP100JR-73-0R1/9119173
+FABLE,KNP1WSJT-52-180R,R2,1,5,1,0.22,1.1,DigiKey US,https://www.digikey.com/en/products/detail/yageo/KNP1WSJT-52-180R/9119594
+FABLE,LM317LBZRAG,U2,1,5,1,0.37,1.85,DigiKey US,https://www.digikey.com/en/products/detail/onsemi/LM317LBZRAG/1476805
+FABLE,LTL-307E,D5,1,5,1,0.19,0.95,DigiKey US,https://www.digikey.com/en/products/detail/liteon/LTL-307E/669997
+FABLE,LTL-307G,D2,1,5,1,0.25,1.25,DigiKey US,https://www.digikey.com/en/products/detail/liteon/LTL-307G/669998
+FABLE,MC33063AP,U1,1,5,1,6.03,30.15,"Mouser 595-MC33063AP, check availability",https://www.mouser.com/en/c/semiconductors/?q=MC33063
+FABLE,MCP1407-E/P,U3,1,5,1,1.25,6.25,DigiKey US,https://www.digikey.com/en/products/detail/microchip-technology/MCP1407-E-P/1228640
+FABLE,MCP3202-CI/P,U6,1,5,1,1.66,8.3,DigiKey US,https://www.digikey.com/en/products/detail/microchip-technology/MCP3202-CI-P/305924
+FABLE,MCP4801-E/P,U5,1,5,1,1.61,8.05,DigiKey US,https://www.digikey.com/en/products/detail/microchip-technology/MCP4801-E-P/MCP4801-E-P-ND/2332804
+FABLE,MF-MSMF075-2,F1,1,5,5,0.314,1.57,DigiKey US,https://www.digikey.com/en/products/detail/bourns-inc/MF-MSMF075-2/662817
+FABLE,MFR-25FBF52-6K04,R12,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-6K04/13177
+FABLE,MFR-25FRF52-10K,R15 R18 R28 R5,4,20,10,0.042,0.84,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-10K/14626
+FABLE,MFR-25FRF52-1K,R17 R22 R6 R8,4,20,10,0.044,0.88,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-1K/18091930
+FABLE,MFR-25FRF52-2K,R13 R21,2,10,10,0.042,0.42,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-2K/14920
+FABLE,MFR-25FRF52-2K2,R4,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-2K2/9138953
+FABLE,MFR-25FRF52-3K,R14,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-3K/9139012
+FABLE,MFR-25FRF52-604R,R11,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-604R/14870
+FABLE,MFR-25FRF52-60K4,R3,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-60K4/15056
+FABLE,MFR-25FRF52-75K,R7,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-75K/15065
+FABLE,MFR-25FTE52-120R,R9,1,5,1,0.11,0.55,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FTE52-120R/9139747
+FABLE,P4SMA43CA,D16,1,5,1,0.75,3.75,DigiKey US,https://www.digikey.com/en/products/detail/littelfuse-inc/P4SMA43CA/715371
+FABLE,PH1-08-UA,J3,1,5,1,0.13,0.65,DigiKey US,https://www.digikey.com/en/products/detail/adam-tech/PH1-08-UA/9830442
+FABLE,PNP300JR-73-0R22,R1,1,5,1,0.47,2.35,DigiKey US,https://www.digikey.com/en/products/detail/yageo/PNP300JR-73-0R22/2058856
+FABLE,RC1206FR-0710KL,R24 R25 R26 R27,4,20,10,0.05,1.0,DigiKey US,https://www.digikey.com/en/products/detail/yageo/RC1206FR-0710KL/731430
+FABLE,RCER71H475K3K1H03B,C9,1,5,1,1.1,5.5,DigiKey US,https://www.digikey.com/en/products/detail/murata-electronics/RCER71H475K3K1H03B/4277828
+FABLE,RDER72A105K2M1H03A,C5,1,5,1,0.89,4.45,DigiKey US,https://www.digikey.com/en/products/detail/murata-electronics/RDER72A105K2M1H03A/4771353
+FABLE,RLB0914-330KL,L1,1,5,1,0.78,3.9,DigiKey US,https://www.digikey.com/en/products/detail/bourns-inc/RLB0914-330KL/2561360
+FABLE,SB150-E3/73,D1,1,5,1,0.62,3.1,"Price proxy only, SB150-E3/54",https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/SB150-E3-73/2142188
+FABLE,SD103A-TR,D4,1,5,1,0.54,2.7,DigiKey US,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/SD103A-TR/3104157
+FABLE,TN2106N3-G,Q3,1,5,1,0.68,3.4,DigiKey US,https://www.digikey.com/en/products/detail/microchip-technology/TN2106N3-G/4902377
+FABLE,USB1125-GF-B,J6,1,5,1,0.88,4.4,DigiKey US,https://www.digikey.com/en/products/detail/gct/USB1125-GF-B/12819955
+FABLE,USB4085-GF-A,J2 J5,2,10,10,0.772,7.72,DigiKey US,https://www.digikey.com/en/products/detail/gct/USB4085-GF-A/2073-USB4085-GF-ACT-ND/9859733
+FABLE,VSMA1085400,D10 D11 D12 D13 D14 D15 D6 D7 D8 D9,10,50,10,2.34,117.0,DigiKey US,https://www.digikey.com/en/products/detail/vishay-semiconductor-opto-division/VSMA1085400/15786357
+FABLE,YK3210203000G,J1 J4,2,10,10,0.533,5.33,DigiKey US,https://www.digikey.com/en/products/detail/amphenol-anytek/YK3210203000G/4961227
+FABLE,ZOR-25-R-52-0R,R16 R19 R23,3,15,10,0.074,1.11,DigiKey US,https://www.digikey.com/en/products/detail/yageo/ZOR-25-R-52-0R/18795
+V2,2N3904TFR,Q4,1,5,1,0.29,1.45,DigiKey US,https://www.digikey.com/en/products/detail/onsemi/2N3904TFR/458818
+V2,5011,TP2,1,5,1,0.28,1.4,DigiKey US,https://www.digikey.com/en/products/detail/keystone-electronics/5011/255333
+V2,A750BK107M1AAAE024,C1,1,5,1,0.46,2.3,DigiKey US,https://www.digikey.com/en/products/detail/kemet/A750BK107M1AAAE024/13420054
+V2,A750MW337M1HAAE020,C6,1,5,1,1.62,8.1,DigiKey US,https://www.digikey.com/en/products/detail/kemet/A750MW337M1HAAE020/13420041
+V2,IRLU024NPBF,Q1 Q2,2,10,10,1.163,11.63,DigiKey US,https://www.digikey.com/en/products/detail/infineon-technologies/IRLU024NPBF/812400
+V2,K104K10X7RF5UH5,C10 C12 C14 C15 C3 C8,6,30,10,0.165,4.95,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K104K10X7RF5UH5/2356754
+V2,K104K20X7RH5UH5,C7,1,5,1,0.54,2.7,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K104K20X7RH5UH5/2356756
+V2,K105K20X7RF5TH5,C11 C2,2,10,10,0.707,7.07,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K105K20X7RF5TH5/2820552
+V2,K224K20X7RF5UH5,C16,1,5,1,0.62,3.1,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K224K20X7RF5UH5/2356767
+V2,K471J15C0GF5UH5,C4,1,5,1,0.36,1.8,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K471J15C0GF5UH5/15219909
+V2,KNP100JR-73-0R1,R10,1,5,1,0.29,1.45,DigiKey US,https://www.digikey.com/en/products/detail/yageo/KNP100JR-73-0R1/9119173
+V2,KNP1WSJT-52-180R,R2,1,5,1,0.22,1.1,DigiKey US,https://www.digikey.com/en/products/detail/yageo/KNP1WSJT-52-180R/9119594
+V2,LM317LBZRAG,U2,1,5,1,0.37,1.85,DigiKey US,https://www.digikey.com/en/products/detail/onsemi/LM317LBZRAG/1476805
+V2,LTL-307E,D5,1,5,1,0.19,0.95,DigiKey US,https://www.digikey.com/en/products/detail/liteon/LTL-307E/669997
+V2,LTL-307G,D2,1,5,1,0.25,1.25,DigiKey US,https://www.digikey.com/en/products/detail/liteon/LTL-307G/669998
+V2,MC33063AP,U1,1,5,1,6.03,30.15,"Mouser 595-MC33063AP, check availability",https://www.mouser.com/en/c/semiconductors/?q=MC33063
+V2,MCP1407-E/P,U3,1,5,1,1.25,6.25,DigiKey US,https://www.digikey.com/en/products/detail/microchip-technology/MCP1407-E-P/1228640
+V2,MCP3202-CI/P,U6,1,5,1,1.66,8.3,DigiKey US,https://www.digikey.com/en/products/detail/microchip-technology/MCP3202-CI-P/305924
+V2,MCP4801-E/P,U5,1,5,1,1.61,8.05,DigiKey US,https://www.digikey.com/en/products/detail/microchip-technology/MCP4801-E-P/MCP4801-E-P-ND/2332804
+V2,MF-MSMF075-2,F1,1,5,5,0.314,1.57,DigiKey US,https://www.digikey.com/en/products/detail/bourns-inc/MF-MSMF075-2/662817
+V2,MFR-25FBF52-6K04,R12,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-6K04/13177
+V2,MFR-25FRF52-10K,R15 R18 R28 R5,4,20,10,0.042,0.84,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-10K/14626
+V2,MFR-25FRF52-1K,R17 R22 R6 R8,4,20,10,0.044,0.88,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-1K/18091930
+V2,MFR-25FRF52-2K,R13 R21,2,10,10,0.042,0.42,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-2K/14920
+V2,MFR-25FRF52-2K2,R4,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-2K2/9138953
+V2,MFR-25FRF52-3K,R14,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-3K/9139012
+V2,MFR-25FRF52-604R,R11,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-604R/14870
+V2,MFR-25FRF52-60K4,R3,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-60K4/15056
+V2,MFR-25FRF52-75K,R7,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-75K/15065
+V2,MFR-25FTE52-120R,R9,1,5,1,0.11,0.55,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FTE52-120R/9139747
+V2,P4SMA43CA,D16,1,5,1,0.75,3.75,DigiKey US,https://www.digikey.com/en/products/detail/littelfuse-inc/P4SMA43CA/715371
+V2,PH1-08-UA,J3,1,5,1,0.13,0.65,DigiKey US,https://www.digikey.com/en/products/detail/adam-tech/PH1-08-UA/9830442
+V2,PNP300JR-73-0R27,R1,1,5,1,0.47,2.35,DigiKey US,https://www.digikey.com/en/products/detail/yageo/PNP300JR-73-0R27/2058857
+V2,RC1206FR-0710KL,R24 R25 R26 R27,4,20,10,0.05,1.0,DigiKey US,https://www.digikey.com/en/products/detail/yageo/RC1206FR-0710KL/731430
+V2,RCER71H475K3K1H03B,C9,1,5,1,1.1,5.5,DigiKey US,https://www.digikey.com/en/products/detail/murata-electronics/RCER71H475K3K1H03B/4277828
+V2,RDER72A105K2M1H03A,C5,1,5,1,0.89,4.45,DigiKey US,https://www.digikey.com/en/products/detail/murata-electronics/RDER72A105K2M1H03A/4771353
+V2,RLB0914-330KL,L1,1,5,1,0.78,3.9,DigiKey US,https://www.digikey.com/en/products/detail/bourns-inc/RLB0914-330KL/2561360
+V2,SB150-E3/73,D1,1,5,1,0.62,3.1,"Price proxy only, SB150-E3/54",https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/SB150-E3-73/2142188
+V2,SD103A-TR,D4,1,5,1,0.54,2.7,DigiKey US,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/SD103A-TR/3104157
+V2,TN2106N3-G,Q3,1,5,1,0.68,3.4,DigiKey US,https://www.digikey.com/en/products/detail/microchip-technology/TN2106N3-G/4902377
+V2,USB1125-GF-B,J6,1,5,1,0.88,4.4,DigiKey US,https://www.digikey.com/en/products/detail/gct/USB1125-GF-B/12819955
+V2,USB4085-GF-A,J2 J5,2,10,10,0.772,7.72,DigiKey US,https://www.digikey.com/en/products/detail/gct/USB4085-GF-A/2073-USB4085-GF-ACT-ND/9859733
+V2,VSMA1085400,D10 D11 D12 D13 D14 D15 D6 D7 D8 D9,10,50,10,2.34,117.0,DigiKey US,https://www.digikey.com/en/products/detail/vishay-semiconductor-opto-division/VSMA1085400/15786357
+V2,YK3210203000G,J1 J4,2,10,10,0.533,5.33,DigiKey US,https://www.digikey.com/en/products/detail/amphenol-anytek/YK3210203000G/4961227
+V2,ZOR-25-R-52-0R,R16 R19 R23,3,15,10,0.074,1.11,DigiKey US,https://www.digikey.com/en/products/detail/yageo/ZOR-25-R-52-0R/18795
+Z56,2N3904TFR,Q4,1,5,1,0.29,1.45,DigiKey US,https://www.digikey.com/en/products/detail/onsemi/2N3904TFR/458818
+Z56,5011,TP2,1,5,1,0.28,1.4,DigiKey US,https://www.digikey.com/en/products/detail/keystone-electronics/5011/255333
+Z56,A750BK107M1AAAE024,C1,1,5,1,0.46,2.3,DigiKey US,https://www.digikey.com/en/products/detail/kemet/A750BK107M1AAAE024/13420054
+Z56,A750MW337M1HAAE020,C6,1,5,1,1.62,8.1,DigiKey US,https://www.digikey.com/en/products/detail/kemet/A750MW337M1HAAE020/13420041
+Z56,BZX55B5V6-TR,D17,1,5,1,0.54,2.7,DigiKey US,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/BZX55B5V6-TR/4828171
+Z56,IRLU024NPBF,Q1 Q2,2,10,10,1.163,11.63,DigiKey US,https://www.digikey.com/en/products/detail/infineon-technologies/IRLU024NPBF/812400
+Z56,K104K10X7RF5UH5,C10 C12 C14 C15 C3 C8,6,30,10,0.165,4.95,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K104K10X7RF5UH5/2356754
+Z56,K104K20X7RH5UH5,C7,1,5,1,0.54,2.7,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K104K20X7RH5UH5/2356756
+Z56,K105K20X7RF5TH5,C11 C2,2,10,10,0.707,7.07,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K105K20X7RF5TH5/2820552
+Z56,K224K20X7RF5UH5,C16,1,5,1,0.62,3.1,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K224K20X7RF5UH5/2356767
+Z56,K471J15C0GF5UH5,C4,1,5,1,0.36,1.8,DigiKey US,https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/K471J15C0GF5UH5/15219909
+Z56,KNP1WSJT-52-180R,R2,1,5,1,0.22,1.1,DigiKey US,https://www.digikey.com/en/products/detail/yageo/KNP1WSJT-52-180R/9119594
+Z56,LM317LBZRAG,U2,1,5,1,0.37,1.85,DigiKey US,https://www.digikey.com/en/products/detail/onsemi/LM317LBZRAG/1476805
+Z56,LTL-307E,D5,1,5,1,0.19,0.95,DigiKey US,https://www.digikey.com/en/products/detail/liteon/LTL-307E/669997
+Z56,LTL-307G,D2,1,5,1,0.25,1.25,DigiKey US,https://www.digikey.com/en/products/detail/liteon/LTL-307G/669998
+Z56,MC33063AP,U1,1,5,1,6.03,30.15,"Mouser 595-MC33063AP, check availability",https://www.mouser.com/en/c/semiconductors/?q=MC33063
+Z56,MCP1407-E/P,U3,1,5,1,1.25,6.25,DigiKey US,https://www.digikey.com/en/products/detail/microchip-technology/MCP1407-E-P/1228640
+Z56,MCP3202-CI/P,U6,1,5,1,1.66,8.3,DigiKey US,https://www.digikey.com/en/products/detail/microchip-technology/MCP3202-CI-P/305924
+Z56,MCP4801-E/P,U5,1,5,1,1.61,8.05,DigiKey US,https://www.digikey.com/en/products/detail/microchip-technology/MCP4801-E-P/MCP4801-E-P-ND/2332804
+Z56,MF-MSMF075-2,F1,1,5,5,0.314,1.57,DigiKey US,https://www.digikey.com/en/products/detail/bourns-inc/MF-MSMF075-2/662817
+Z56,MFR-25FBF52-6K04,R12,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-6K04/13177
+Z56,MFR-25FRF52-10K,R15 R18 R28 R5,4,20,10,0.042,0.84,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-10K/14626
+Z56,MFR-25FRF52-1K,R17 R22 R6 R8,4,20,10,0.044,0.88,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-1K/18091930
+Z56,MFR-25FRF52-2K,R21,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-2K/14920
+Z56,MFR-25FRF52-2K2,R4,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-2K2/9138953
+Z56,MFR-25FRF52-3K,R14,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-3K/9139012
+Z56,MFR-25FRF52-604R,R11,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-604R/14870
+Z56,MFR-25FRF52-60K4,R3,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-60K4/15056
+Z56,MFR-25FRF52-75K,R7,1,5,1,0.1,0.5,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-75K/15065
+Z56,MFR-25FTE52-120R,R9,1,5,1,0.11,0.55,DigiKey US,https://www.digikey.com/en/products/detail/yageo/MFR-25FTE52-120R/9139747
+Z56,P4SMA43CA,D16,1,5,1,0.75,3.75,DigiKey US,https://www.digikey.com/en/products/detail/littelfuse-inc/P4SMA43CA/715371
+Z56,PAC100001007FA1000,R10,1,5,1,1.42,7.1,DigiKey US,https://www.digikey.com/en/products/detail/vishay/PAC100001007FA1000/595269
+Z56,PH1-08-UA,J3,1,5,1,0.13,0.65,DigiKey US,https://www.digikey.com/en/products/detail/adam-tech/PH1-08-UA/9830442
+Z56,PNP300JR-73-0R27,R1,1,5,1,0.47,2.35,DigiKey US,https://www.digikey.com/en/products/detail/yageo/PNP300JR-73-0R27/2058857
+Z56,RC1206FR-0710KL,R24 R25 R26 R27,4,20,10,0.05,1.0,DigiKey US,https://www.digikey.com/en/products/detail/yageo/RC1206FR-0710KL/731430
+Z56,RCER71H475K3K1H03B,C9,1,5,1,1.1,5.5,DigiKey US,https://www.digikey.com/en/products/detail/murata-electronics/RCER71H475K3K1H03B/4277828
+Z56,RDER72A105K2M1H03A,C5,1,5,1,0.89,4.45,DigiKey US,https://www.digikey.com/en/products/detail/murata-electronics/RDER72A105K2M1H03A/4771353
+Z56,RLB0914-330KL,L1,1,5,1,0.78,3.9,DigiKey US,https://www.digikey.com/en/products/detail/bourns-inc/RLB0914-330KL/2561360
+Z56,SB150-E3/73,D1,1,5,1,0.62,3.1,"Price proxy only, SB150-E3/54",https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/SB150-E3-73/2142188
+Z56,SD103A-TR,D4,1,5,1,0.54,2.7,DigiKey US,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/SD103A-TR/3104157
+Z56,TN2106N3-G,Q3,1,5,1,0.68,3.4,DigiKey US,https://www.digikey.com/en/products/detail/microchip-technology/TN2106N3-G/4902377
+Z56,USB1125-GF-B,J6,1,5,1,0.88,4.4,DigiKey US,https://www.digikey.com/en/products/detail/gct/USB1125-GF-B/12819955
+Z56,USB4085-GF-A,J2 J5,2,10,10,0.772,7.72,DigiKey US,https://www.digikey.com/en/products/detail/gct/USB4085-GF-A/2073-USB4085-GF-ACT-ND/9859733
+Z56,VSMA1085400,D10 D11 D12 D13 D14 D15 D6 D7 D8 D9,10,50,10,2.34,117.0,DigiKey US,https://www.digikey.com/en/products/detail/vishay-semiconductor-opto-division/VSMA1085400/15786357
+Z56,YK3210203000G,J1 J4,2,10,10,0.533,5.33,DigiKey US,https://www.digikey.com/en/products/detail/amphenol-anytek/YK3210203000G/4961227
+Z56,ZOR-25-R-52-0R,R16 R19 R23,3,15,10,0.074,1.11,DigiKey US,https://www.digikey.com/en/products/detail/yageo/ZOR-25-R-52-0R/18795
