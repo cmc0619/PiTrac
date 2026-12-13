@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Pi Connector Parts-codex-radical")(type "KiCad")(uri "${KIPRJMOD}/Pi Connector Parts-codex-radical.pretty")(options "")(descr "PiTrac custom footprints"))
+)
